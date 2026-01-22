@@ -1,0 +1,15 @@
+{
+  "hash": "efb8db36",
+  "configHash": "f9dc7be1",
+  "lockfileHash": "300b97d4",
+  "browserHash": "50d6ac77",
+  "optimized": {
+    "crypto-js": {
+      "src": "../../../../../node_modules/crypto-js/index.js",
+      "file": "crypto-js.js",
+      "fileHash": "629becf7",
+      "needsInterop": true
+    }
+  },
+  "chunks": {}
+}

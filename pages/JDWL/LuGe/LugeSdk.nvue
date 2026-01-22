@@ -1,0 +1,40 @@
+<template>
+	<div>
+		<button type="primary" @click="XXPermissions">权限</button>
+		<button type="primary" @click="initializeGT">高德初始化</button>
+		<button type="primary" @click="initializeLG">路哥初始化</button>
+		<button type="primary" @click="LGLocationApi">上传定位</button>
+	</div>
+</template>
+
+<script>
+	// 获取 module 
+	var testModule = uni.requireNativePlugin("TestModule")
+	const modal = uni.requireNativePlugin('modal');
+	export default {
+		onLoad() {
+			plus.globalEvent.addEventListener('TestEvent', function(e){
+				modal.toast({
+					message: "TestEvent收到："+e.msg,
+					duration: 1.5
+				});
+			});
+		},
+		methods: {
+			XXPermissions() {
+				testModule.XXPermissions();
+			},
+			initializeGT(){
+				testModule.initializeGT();
+			},
+			initializeLG(){
+				testModule.initializeLG();
+			},
+			LGLocationApi(){
+				testModule.LGLocationApi("1","123456789");
+			}
+			
+			
+		}
+	}
+</script>

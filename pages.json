@@ -1,0 +1,613 @@
+{
+	"pages": [{
+			"path": "pages/index/login",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+		}, {
+			"path": "pages/tab01/tab01",
+			"style": {
+				"navigationBarTitleText": "首页",
+				"enablePullDownRefresh": true,
+				"navigationBarBackgroundColor": "#D4E5FB",
+				"titleNView": {
+
+					"buttons": [{
+							"text": "\ue60b",
+							"fontSrc": "/static/iconfont/iconfont.ttf",
+							"fontSize": "22px"
+
+						},
+						{
+							"text": "\ue7d1",
+							"fontSrc": "/static/iconfont/iconfont.ttf",
+							"fontSize": "22px"
+						}
+					]
+				}
+			}
+
+		}, {
+			"path": "pages/tab02/tab02",
+			"style": {
+				"navigationBarTitleText": "委托",
+				"enablePullDownRefresh": true,
+				"navigationBarBackgroundColor": "#fff",
+				"titleNView": {
+					"buttons": [{
+							"text": "\ue603",
+							"fontSrc": "/static/iconfont/iconfont.ttf",
+							"fontSize": "22px",
+							"color": "#3B83FF"
+						},
+						{
+							"text": "\ue657",
+							"fontSrc": "/static/iconfont/iconfont.ttf",
+							"fontSize": "22px",
+							"color": "#3B83FF"
+						}
+					]
+				}
+			}
+
+		}, {
+			"path": "pages/tab03/tab03",
+			"style": {
+				"navigationBarTitleText": "运单",
+				"enablePullDownRefresh": true,
+				"navigationBarBackgroundColor": "#fff"
+			}
+
+		}, {
+			"path": "pages/tab04/tab04",
+			"style": {
+				"navigationBarTitleText": "x",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/tab05/tab05",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": true,
+				"navigationBarBackgroundColor": "#D4E5FB"
+			}
+		}, {
+			"path": "pages/common/select/line",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#D4E5FB"
+			}
+		},
+		{
+			"path": "pages/common/select/block",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#D4E5FB"
+			}
+		},
+		{
+			"path": "pages/common/select/tree",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#D4E5FB"
+			}
+		}, {
+			"path": "pages/hz/common/select/line",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#D4E5FB"
+			}
+		}, {
+			"path": "pages/common/form/form",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"titleNView": {
+						"titleText": "",
+						"titleSize": "16px",
+						"titleAlign": "center",
+						"titleColor": "#010101",
+						"buttons": [{
+								"text": "编辑",
+								"fontSize": "16px",
+								"color": "#307CFF",
+								"fontWeight": 500,
+								"marginRight": 30
+							}
+
+						]
+					}
+				}
+			}
+		}, {
+			"path": "pages/hz/common/form/form",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/hz/common/form/detail_from",
+			"style": {
+				"navigationBarTitleText": "详情",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/common/form/order_from",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"titleNView": {
+						"titleText": "列表",
+						"titleSize": "16px",
+						"titleAlign": "center",
+						"titleColor": "#010101",
+						"buttons": [{
+							"text": "列表",
+							"fontSize": "16px",
+							"color": "#307CFF",
+							"fontWeight": 500,
+							"marginRight": 30
+						}]
+					}
+				}
+			}
+		}, {
+			"path": "pages/common/list/list",
+			"style": {
+				"navigationBarTitleText": "列表",
+				"enablePullDownRefresh": true,
+				"app-plus": {
+					"titleNView": {
+						"titleText": "列表",
+						"titleSize": "16px",
+						"titleAlign": "center",
+						"titleColor": "#010101",
+						"buttons": [{
+							"text": "添加",
+							"fontSize": "16px",
+							"color": "#307CFF",
+							"fontWeight": 500,
+							"marginRight": 30
+						}]
+					}
+				}
+			}
+		}, {
+			"path": "pages/common/list/list_record",
+			"style": {
+				"app-plus": { //app配置自定义导航
+					"titleNView": false, //app禁止使用原神导航
+					"navigationBarTextStyle": "white" // 状态栏字体为白色，只能为 white-白色，black-黑色 二选一
+				}
+			}
+		}, {
+			"path": "pages/common/list/list_record2",
+			"style": {
+				"navigationBarTitleText": "列表",
+				"enablePullDownRefresh": true,
+				"app-plus": {
+					"titleNView": {
+						"titleText": "列表",
+						"titleSize": "16px",
+						"titleAlign": "center",
+						"titleColor": "#010101",
+						"buttons": [{
+							"text": "添加",
+							"fontSize": "16px",
+							"color": "#307CFF",
+							"fontWeight": 500,
+							"marginRight": 30
+						}]
+					}
+				}
+			}
+		}, {
+			"path": "pages/common/detail/detail",
+			"style": {
+				"navigationBarTitleText": "详情",
+				"enablePullDownRefresh": false,
+				"app-plus": {
+					"titleNView": {
+						"titleText": "详情",
+						"titleSize": "16px",
+						"titleAlign": "center",
+						"titleColor": "#010101"
+					}
+				}
+			}
+		}, {
+			"path": "pages/tab05/setting",
+			"style": {
+				"navigationBarTitleText": "设置",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/common/webview/webview",
+			"style": {
+				"navigationBarTitleText": "外部链接",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/common/assigned/carOwner",
+			"style": {
+				"navigationBarTitleText": "分配车主",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/hz/common/assigned/carOwner",
+			"style": {
+				"navigationBarTitleText": "分配承运商",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/hz/common/assigned/driver",
+			"style": {
+				"navigationBarTitleText": "分配司机",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/hz/common/assigned/bills",
+			"style": {
+				"navigationBarTitleText": "尾差单据",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#fff"
+			}
+
+		}, {
+			"path": "pages/tab05/aboutWe",
+			"style": {
+				"navigationBarTitleText": "关于我们",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/index/xieyiDetile",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/tab05/findpass",
+			"style": {
+				"navigationBarTitleText": "修改密码",
+				"enablePullDownRefresh": false,
+				"navigationStyle": "custom"
+			}
+
+		}, {
+			"path": "pages/common/assigned/driver",
+			"style": {
+				"navigationBarTitleText": "派车配载",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#fff"
+			}
+
+		}, {
+			"path": "pages/common/assigned/entust_driver",
+			"style": {
+				"navigationBarTitleText": "接单确认",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#fff"
+			}
+
+		}, {
+			"path": "pages/index/select-role",
+			"style": {
+				"navigationBarTitleText": "选择角色",
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/common/detail/waybill",
+			"style": {
+				"navigationBarTitleText": "运单详情",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/common/assigned/bills",
+			"style": {
+				"navigationBarTitleText": "尾差单据",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#fff"
+			}
+
+		}, {
+			"path": "pages/tab03/order_rcxz",
+			"style": {
+				"navigationBarTitleText": "入厂须知",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/common/detail/map-polyline",
+			"style": {
+				"navigationBarTitleText": "行程轨迹",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/common/detail/task",
+			"style": {
+				"navigationBarTitleText": "委托单详情",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/common/detail/entrustQR",
+			"style": {
+				"navigationBarTitleText": "委托单详情",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/tab03/order_QRCode",
+			"style": {
+				"navigationBarTitleText": "二维码",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/common/detail/dzDetile",
+			"style": {
+				"navigationBarTitleText": "对账详情",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/common/detail/jsDetile",
+			"style": {
+				"navigationBarTitleText": "结算详情",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/common/detail/fkDetile",
+			"style": {
+				"navigationBarTitleText": "付款详情",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/common/detail/fpDetile",
+			"style": {
+				"navigationBarTitleText": "发票详情",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/common/detail/yfDetile",
+			"style": {
+				"navigationBarTitleText": "应付详情",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/tab05/JS/duizhang_cy",
+			"style": {
+				"navigationBarTitleText": "对账存疑",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/tab05/JS/duizhang_tl",
+			"style": {
+				"navigationBarTitleText": "对账调量",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/tab05/JS/fapiao_upload",
+			"style": {
+				"navigationBarTitleText": "上传发票",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/tab05/JS/jiesuan_qr",
+			"style": {
+				"navigationBarTitleText": "我的结算单",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/tab03/order_qd",
+			"style": {
+				"navigationBarTitleText": "入厂签到",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/common/assigned/dispatchRecord",
+			"style": {
+				"navigationBarTitleText": "最近派车记录",
+				"enablePullDownRefresh": false,
+				"navigationBarBackgroundColor": "#fff"
+			}
+
+		}, {
+			"path": "pages/index/register",
+			"style": {
+				"navigationBarTitleText": "注册",
+				"navigationStyle": "custom",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/subscriptionSource/setting",
+			"style": {
+				"navigationBarTitleText": "订阅设置",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/subscriptionSource/index",
+			"style": {
+				"navigationBarTitleText": "订阅货源",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/subscriptionSource/addLine",
+			"style": {
+				"navigationBarTitleText": "添加订阅线路",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/tab05/JS/Js",
+			"style": {
+				"navigationBarTitleText": "结算",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/common/detail/robOrder",
+			"style": {
+				"navigationBarTitleText": "详情",
+				"enablePullDownRefresh": false
+			}
+		}, {
+			"path": "pages/subscriptionSource/confirmOrder",
+			"style": {
+				"navigationBarTitleText": "确认下单",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/tab03/order_add_qs",
+			"style": {
+				"navigationBarTitleText": "签收",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/tab01/index",
+			"style": {
+				"navigationBarTitleText": "",
+				"enablePullDownRefresh": false
+			}
+
+		},
+		{
+			"path": "pages/common/detail/transportNode",
+			"style": {
+				"navigationBarTitleText": "运输节点",
+				"enablePullDownRefresh": false
+			}
+		}
+
+		, {
+			"path": "pages/sj/tab05",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/hz/tab05",
+			"style": {
+				"navigationBarTitleText": "我的",
+				"enablePullDownRefresh": false
+			}
+
+		}, {
+			"path": "pages/sj/tab01",
+			"style": {
+				"navigationBarTitleText": "首页",
+				"enablePullDownRefresh": false
+			}
+
+		},
+		{
+			"path": "pages/common/list/queueList",
+			"style": {
+				"navigationBarTitleText": "排队信息",
+				"enablePullDownRefresh": true
+			}
+		},
+		{
+			"path": "pages/tab01/notic",
+			"style": {
+				"navigationBarTitleText": "消息列表",
+				"enablePullDownRefresh": true
+			}
+		},
+
+		{
+			"path": "pages/tab01/sysNotic",
+			"style": {
+				"navigationBarTitleText": "详情",
+				"enablePullDownRefresh": false
+			}
+		},
+		{
+			"path" : "pages/common/list/queueInfo",
+			"style" : 
+			{
+				"navigationBarTitleText" : "排队信息",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/tab03/ycsbList",
+			"style" : 
+			{
+				"navigationBarTitleText" : "异常上报列表",
+				"enablePullDownRefresh" : false
+			}
+		},
+		{
+			"path" : "pages/tab03/qsOrYflr",
+			"style" : 
+			{
+				"navigationBarTitleText" : "",
+				"enablePullDownRefresh" : false
+			}
+		}
+
+	],
+
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#7A7E83",
+		"selectedColor": "#1677ff",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff",
+		"height": "60px",
+		"fontSize": "13px",
+		"list": [{
+				"pagePath": "pages/tab01/tab01",
+				"iconPath": "static/tab/ico_1.png",
+				"selectedIconPath": "static/tab/ico_1a.png",
+				"text": "首页"
+			},
+			{
+				"pagePath": "pages/tab02/tab02",
+				"iconPath": "static/tab/ico_2.png",
+				"selectedIconPath": "static/tab/ico_2a.png",
+				"text": "委托"
+			},
+			{
+				"pagePath": "pages/tab03/tab03",
+				"iconPath": "static/tab/ico_3.png",
+				"selectedIconPath": "static/tab/ico_3a.png",
+				"text": "运单"
+			},
+			{
+				"pagePath": "pages/tab05/tab05",
+				"iconPath": "static/tab/ico_5.png",
+				"selectedIconPath": "static/tab/ico_5a.png",
+				"text": "我的"
+			}
+		]
+	}
+
+}
